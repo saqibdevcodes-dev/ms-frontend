@@ -24,7 +24,7 @@
     "multer": "^1.4.5-lts.1",
     "mysql": "^2.18.1",
     "mysql2": "^3.27.0",
-    "nodemailer": "^10.6.8",
+    "nodemailer": "^11.1.0",
     "nodemon": "^3.1.14",
     "socket.io": "^4.8.4",
     "tunnel-ssh": "^5.2.0",
